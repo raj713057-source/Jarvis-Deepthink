@@ -1,0 +1,7 @@
+{
+  "name": "Jarvis AI Assistant",
+  "description": "A conversational AI assistant powered by Gemini. Have real-time voice conversations, generate and preview code for web applications, and leverage thinking mode for complex problem-solving.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
